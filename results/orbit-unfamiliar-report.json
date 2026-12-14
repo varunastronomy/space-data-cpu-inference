@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "kind": "orbit_observations",
+  "source_id": "unknown-larger_orbit_overlap-000/nominal",
+  "input_sha256": "e730358326415f508b5e5344c8bccce9268320851c109b7b34b88b14987ac9b0",
+  "bundle_id": "digantara-cpu-replay-v1",
+  "model_sha256": "f6013d1e938a794b20b5b7e92f7baf4c295a4517420ae6b0b03114ee2a47281f",
+  "manifest_sha256": "f9155191903ebbd72aa5c5b31c4606833204ebf2d2b44ee34438e5ff539e7c9d",
+  "precision": "fp32",
+  "status": "withheld",
+  "reasons": [],
+  "quality": {
+    "samples": 96,
+    "observed": 96,
+    "estimated": 95,
+    "rejected": 0,
+    "innovation_alert_rows": 0,
+    "accepted_windows": 0
+  },
+  "windows": [
+    {
+      "start_s": 480.0,
+      "end_s": 1620.0,
+      "label": null,
+      "candidate": "high_inclination",
+      "known_class_confidence": 0.9999999952891441,
+      "estimated_semimajor_km": 29366.634463141232,
+      "support_distance": 1.2253328358506776,
+      "reasons": [
+        "outside_size_support"
+      ],
+      "accepted_updates": 20
+    },
+    {
+      "start_s": 1680.0,
+      "end_s": 2820.0,
+      "label": null,
+      "candidate": "high_inclination",
+      "known_class_confidence": 0.9999999947771572,
+      "estimated_semimajor_km": 29370.431498474623,
+      "support_distance": 1.2269561279557446,
+      "reasons": [
+        "outside_size_support"
+      ],
+      "accepted_updates": 20
+    },
+    {
+      "start_s": 2880.0,
+      "end_s": 4020.0,
+      "label": null,
+      "candidate": "high_inclination",
+      "known_class_confidence": 0.9999999949029426,
+      "estimated_semimajor_km": 29370.016665865132,
+      "support_distance": 1.2270452104756278,
+      "reasons": [
+        "outside_size_support"
+      ],
+      "accepted_updates": 20
+    },
+    {
+      "start_s": 4080.0,
+      "end_s": 5220.0,
+      "label": null,
+      "candidate": "high_inclination",
+      "known_class_confidence": 0.999999995982648,
+      "estimated_semimajor_km": 29369.742181078218,
+      "support_distance": 1.2270185144250934,
+      "reasons": [
+        "outside_size_support"
+      ],
+      "accepted_updates": 20
+    }
+  ]
+}

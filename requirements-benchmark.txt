@@ -1,0 +1,11 @@
+-r requirements.txt
+onnx==1.21.0
+ml-dtypes==0.5.4
+protobuf==6.33.6
+torch==2.12.0
+pandas==3.0.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+Pillow==12.1.1
+pytest==9.1.1
+jsonschema==4.26.0

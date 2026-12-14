@@ -1,0 +1,14 @@
+{
+  "source_id": "NASA-JPL/SMAP/E-13/test/5200:5712",
+  "archive_start": 5200,
+  "intervals_half_open": [
+    [
+      109,
+      211
+    ],
+    [
+      400,
+      441
+    ]
+  ]
+}

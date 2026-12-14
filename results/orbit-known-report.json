@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "orbit_observations",
+  "source_id": "test-high_inclination-000/corrupted",
+  "input_sha256": "eb4567285cd82701de1326663c3746d9031592cf7d0e5be33ba7b29896b56ebe",
+  "bundle_id": "digantara-cpu-replay-v1",
+  "model_sha256": "f6013d1e938a794b20b5b7e92f7baf4c295a4517420ae6b0b03114ee2a47281f",
+  "manifest_sha256": "f9155191903ebbd72aa5c5b31c4606833204ebf2d2b44ee34438e5ff539e7c9d",
+  "precision": "fp32",
+  "status": "scored",
+  "reasons": [],
+  "quality": {
+    "samples": 96,
+    "observed": 68,
+    "estimated": 95,
+    "rejected": 8,
+    "innovation_alert_rows": 0,
+    "accepted_windows": 4
+  },
+  "windows": [
+    {
+      "start_s": 480.0,
+      "end_s": 1620.0,
+      "label": "high_inclination",
+      "candidate": "high_inclination",
+      "known_class_confidence": 0.9999992690346854,
+      "estimated_semimajor_km": 19773.628456878247,
+      "support_distance": 0.40778647758666886,
+      "reasons": [],
+      "accepted_updates": 11
+    },
+    {
+      "start_s": 1680.0,
+      "end_s": 2820.0,
+      "label": "high_inclination",
+      "candidate": "high_inclination",
+      "known_class_confidence": 0.9999993728596562,
+      "estimated_semimajor_km": 19783.80049628982,
+      "support_distance": 0.407825783315631,
+      "reasons": [],
+      "accepted_updates": 15
+    },
+    {
+      "start_s": 2880.0,
+      "end_s": 4020.0,
+      "label": "high_inclination",
+      "candidate": "high_inclination",
+      "known_class_confidence": 0.9999997223179536,
+      "estimated_semimajor_km": 19783.98404099439,
+      "support_distance": 0.40780042478081674,
+      "reasons": [],
+      "accepted_updates": 8
+    },
+    {
+      "start_s": 4080.0,
+      "end_s": 5220.0,
+      "label": "high_inclination",
+      "candidate": "high_inclination",
+      "known_class_confidence": 0.9999994782723993,
+      "estimated_semimajor_km": 19783.008296485077,
+      "support_distance": 0.4078232474621496,
+      "reasons": [],
+      "accepted_updates": 10
+    }
+  ]
+}

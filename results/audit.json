@@ -1,0 +1,1487 @@
+{
+  "schema_version": 1,
+  "orbit": {
+    "fp32": {
+      "test": {
+        "all": {
+          "project3_policy": {
+            "windows": 1728,
+            "accepted": 1701,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9994212962962963,
+            "ece_10": 0.0013923992066068992
+          },
+          "plus_size_support": {
+            "windows": 1728,
+            "accepted": 1701,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9994212962962963,
+            "ece_10": 0.0013923992066068992
+          },
+          "capstone_policy": {
+            "windows": 1728,
+            "accepted": 1658,
+            "coverage": 0.9594907407407407,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9994212962962963,
+            "ece_10": 0.0013923992066068992
+          }
+        },
+        "nominal": {
+          "project3_policy": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9982638888888888,
+            "ece_10": 0.0009246992600685246
+          },
+          "plus_size_support": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9982638888888888,
+            "ece_10": 0.0009246992600685246
+          },
+          "capstone_policy": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9982638888888888,
+            "ece_10": 0.0009246992600685246
+          }
+        },
+        "gaps": {
+          "project3_policy": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0023570426161317673
+          },
+          "plus_size_support": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0023570426161317673
+          },
+          "capstone_policy": {
+            "windows": 576,
+            "accepted": 555,
+            "coverage": 0.9635416666666666,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0023570426161317673
+          }
+        },
+        "corrupted": {
+          "project3_policy": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0012480294818233643
+          },
+          "plus_size_support": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0012480294818233643
+          },
+          "capstone_policy": {
+            "windows": 576,
+            "accepted": 536,
+            "coverage": 0.9305555555555556,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0012480294818233643
+          }
+        }
+      },
+      "unknown": {
+        "all": {
+          "project3_policy": {
+            "windows": 1920,
+            "accepted": 466,
+            "coverage": 0.24270833333333333,
+            "false_labeled": 466,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 1920,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 1920,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "nominal": {
+          "project3_policy": {
+            "windows": 640,
+            "accepted": 156,
+            "coverage": 0.24375,
+            "false_labeled": 156,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "gaps": {
+          "project3_policy": {
+            "windows": 640,
+            "accepted": 156,
+            "coverage": 0.24375,
+            "false_labeled": 156,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "corrupted": {
+          "project3_policy": {
+            "windows": 640,
+            "accepted": 154,
+            "coverage": 0.240625,
+            "false_labeled": 154,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "intermediate_eccentricity": {
+          "project3_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "larger_orbit_overlap": {
+          "project3_policy": {
+            "windows": 480,
+            "accepted": 466,
+            "coverage": 0.9708333333333333,
+            "false_labeled": 466,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "middle_inclination": {
+          "project3_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "near_polar": {
+          "project3_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        }
+      }
+    },
+    "int8": {
+      "test": {
+        "all": {
+          "project3_policy": {
+            "windows": 1728,
+            "accepted": 1701,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9988425925925926,
+            "ece_10": 0.0021175334812305133
+          },
+          "plus_size_support": {
+            "windows": 1728,
+            "accepted": 1701,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9988425925925926,
+            "ece_10": 0.0021175334812305133
+          },
+          "capstone_policy": {
+            "windows": 1728,
+            "accepted": 1658,
+            "coverage": 0.9594907407407407,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9988425925925926,
+            "ece_10": 0.0021175334812305133
+          }
+        },
+        "nominal": {
+          "project3_policy": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9982638888888888,
+            "ece_10": 0.002499188107962914
+          },
+          "plus_size_support": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9982638888888888,
+            "ece_10": 0.002499188107962914
+          },
+          "capstone_policy": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9982638888888888,
+            "ece_10": 0.002499188107962914
+          }
+        },
+        "gaps": {
+          "project3_policy": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9982638888888888,
+            "ece_10": 0.0025279651360092825
+          },
+          "plus_size_support": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9982638888888888,
+            "ece_10": 0.0025279651360092825
+          },
+          "capstone_policy": {
+            "windows": 576,
+            "accepted": 555,
+            "coverage": 0.9635416666666666,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 0.9982638888888888,
+            "ece_10": 0.0025279651360092825
+          }
+        },
+        "corrupted": {
+          "project3_policy": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0013254471997193426
+          },
+          "plus_size_support": {
+            "windows": 576,
+            "accepted": 567,
+            "coverage": 0.984375,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0013254471997193426
+          },
+          "capstone_policy": {
+            "windows": 576,
+            "accepted": 536,
+            "coverage": 0.9305555555555556,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0013254471997193426
+          }
+        }
+      },
+      "unknown": {
+        "all": {
+          "project3_policy": {
+            "windows": 1920,
+            "accepted": 465,
+            "coverage": 0.2421875,
+            "false_labeled": 465,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 1920,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 1920,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "nominal": {
+          "project3_policy": {
+            "windows": 640,
+            "accepted": 156,
+            "coverage": 0.24375,
+            "false_labeled": 156,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "gaps": {
+          "project3_policy": {
+            "windows": 640,
+            "accepted": 156,
+            "coverage": 0.24375,
+            "false_labeled": 156,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "corrupted": {
+          "project3_policy": {
+            "windows": 640,
+            "accepted": 153,
+            "coverage": 0.2390625,
+            "false_labeled": 153,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 640,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "intermediate_eccentricity": {
+          "project3_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "larger_orbit_overlap": {
+          "project3_policy": {
+            "windows": 480,
+            "accepted": 465,
+            "coverage": 0.96875,
+            "false_labeled": 465,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "middle_inclination": {
+          "project3_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "near_polar": {
+          "project3_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 480,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        }
+      }
+    }
+  },
+  "orbit_fresh": {
+    "fp32": {
+      "test": {
+        "all": {
+          "project3_policy": {
+            "windows": 864,
+            "accepted": 853,
+            "coverage": 0.9872685185185185,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 9.989327480451653e-05
+          },
+          "plus_size_support": {
+            "windows": 864,
+            "accepted": 853,
+            "coverage": 0.9872685185185185,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 9.989327480451653e-05
+          },
+          "capstone_policy": {
+            "windows": 864,
+            "accepted": 835,
+            "coverage": 0.9664351851851852,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 9.989327480451653e-05
+          }
+        },
+        "nominal": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 284,
+            "coverage": 0.9861111111111112,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0001313305117669792
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 284,
+            "coverage": 0.9861111111111112,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0001313305117669792
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 284,
+            "coverage": 0.9861111111111112,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0001313305117669792
+          }
+        },
+        "gaps": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 282,
+            "coverage": 0.9791666666666666,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0001544390410548567
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 282,
+            "coverage": 0.9791666666666666,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0001544390410548567
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 275,
+            "coverage": 0.9548611111111112,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.0001544390410548567
+          }
+        },
+        "corrupted": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 287,
+            "coverage": 0.9965277777777778,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 1.3910271591713705e-05
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 287,
+            "coverage": 0.9965277777777778,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 1.3910271591713705e-05
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 276,
+            "coverage": 0.9583333333333334,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 1.3910271591713705e-05
+          }
+        }
+      },
+      "unknown": {
+        "all": {
+          "project3_policy": {
+            "windows": 1152,
+            "accepted": 278,
+            "coverage": 0.24131944444444445,
+            "false_labeled": 278,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 1152,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 1152,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "nominal": {
+          "project3_policy": {
+            "windows": 384,
+            "accepted": 94,
+            "coverage": 0.24479166666666666,
+            "false_labeled": 94,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "gaps": {
+          "project3_policy": {
+            "windows": 384,
+            "accepted": 93,
+            "coverage": 0.2421875,
+            "false_labeled": 93,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "corrupted": {
+          "project3_policy": {
+            "windows": 384,
+            "accepted": 91,
+            "coverage": 0.23697916666666666,
+            "false_labeled": 91,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "intermediate_eccentricity": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "larger_orbit_overlap": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 278,
+            "coverage": 0.9652777777777778,
+            "false_labeled": 278,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "middle_inclination": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "near_polar": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        }
+      }
+    },
+    "int8": {
+      "test": {
+        "all": {
+          "project3_policy": {
+            "windows": 864,
+            "accepted": 853,
+            "coverage": 0.9872685185185185,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 6.584560381111499e-05
+          },
+          "plus_size_support": {
+            "windows": 864,
+            "accepted": 853,
+            "coverage": 0.9872685185185185,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 6.584560381111499e-05
+          },
+          "capstone_policy": {
+            "windows": 864,
+            "accepted": 835,
+            "coverage": 0.9664351851851852,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 6.584560381111499e-05
+          }
+        },
+        "nominal": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 284,
+            "coverage": 0.9861111111111112,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 8.075369100202157e-05
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 284,
+            "coverage": 0.9861111111111112,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 8.075369100202157e-05
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 284,
+            "coverage": 0.9861111111111112,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 8.075369100202157e-05
+          }
+        },
+        "gaps": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 282,
+            "coverage": 0.9791666666666666,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.00010488650792250192
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 282,
+            "coverage": 0.9791666666666666,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.00010488650792250192
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 275,
+            "coverage": 0.9548611111111112,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 0.00010488650792250192
+          }
+        },
+        "corrupted": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 287,
+            "coverage": 0.9965277777777778,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 1.1896612508821492e-05
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 287,
+            "coverage": 0.9965277777777778,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 1.1896612508821492e-05
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 276,
+            "coverage": 0.9583333333333334,
+            "false_labeled": 0,
+            "accuracy_accepted": 1.0,
+            "closed_set_accuracy": 1.0,
+            "ece_10": 1.1896612508821492e-05
+          }
+        }
+      },
+      "unknown": {
+        "all": {
+          "project3_policy": {
+            "windows": 1152,
+            "accepted": 278,
+            "coverage": 0.24131944444444445,
+            "false_labeled": 278,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 1152,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 1152,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "nominal": {
+          "project3_policy": {
+            "windows": 384,
+            "accepted": 94,
+            "coverage": 0.24479166666666666,
+            "false_labeled": 94,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "gaps": {
+          "project3_policy": {
+            "windows": 384,
+            "accepted": 93,
+            "coverage": 0.2421875,
+            "false_labeled": 93,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "corrupted": {
+          "project3_policy": {
+            "windows": 384,
+            "accepted": 91,
+            "coverage": 0.23697916666666666,
+            "false_labeled": 91,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 384,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "intermediate_eccentricity": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "larger_orbit_overlap": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 278,
+            "coverage": 0.9652777777777778,
+            "false_labeled": 278,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "middle_inclination": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        },
+        "near_polar": {
+          "project3_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "plus_size_support": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          },
+          "capstone_policy": {
+            "windows": 288,
+            "accepted": 0,
+            "coverage": 0.0,
+            "false_labeled": 0,
+            "accuracy_accepted": null,
+            "closed_set_accuracy": null,
+            "ece_10": null
+          }
+        }
+      }
+    }
+  },
+  "telemetry": {
+    "fp32": {
+      "clean": {
+        "channels": 81,
+        "samples": 509555,
+        "scored": 509231,
+        "truth_events": 104,
+        "matched_events": 54,
+        "false_alerts": 475,
+        "missed_events": 50,
+        "coverage": 0.999364151072995,
+        "event_recall": 0.5192307692307693,
+        "false_alerts_per_1000_scored": 0.9327790334838216
+      },
+      "gaps": {
+        "channels": 81,
+        "samples": 509555,
+        "scored": 427125,
+        "truth_events": 104,
+        "matched_events": 45,
+        "false_alerts": 714,
+        "missed_events": 59,
+        "coverage": 0.8382313979845158,
+        "event_recall": 0.4326923076923077,
+        "false_alerts_per_1000_scored": 1.671641791044776
+      }
+    },
+    "int8": {
+      "clean": {
+        "channels": 81,
+        "samples": 509555,
+        "scored": 509231,
+        "truth_events": 104,
+        "matched_events": 54,
+        "false_alerts": 486,
+        "missed_events": 50,
+        "coverage": 0.999364151072995,
+        "event_recall": 0.5192307692307693,
+        "false_alerts_per_1000_scored": 0.9543802321539734
+      },
+      "gaps": {
+        "channels": 81,
+        "samples": 509555,
+        "scored": 427125,
+        "truth_events": 104,
+        "matched_events": 45,
+        "false_alerts": 579,
+        "missed_events": 59,
+        "coverage": 0.8382313979845158,
+        "event_recall": 0.4326923076923077,
+        "false_alerts_per_1000_scored": 1.3555750658472343
+      }
+    }
+  },
+  "orbit_manifest_sha256": "4c12b0b4548c9a4496159cdb99bbff2575a6214e9e6cf39534d2222a3a176c15",
+  "nasa_archive_sha256": "6084d3ee3906381f2c98aa3773b6b2d77c82413503faa78f962196582e873733",
+  "orbit_test_trajectories": {
+    "test": 144,
+    "unknown": 160
+  },
+  "orbit_fresh_trajectories": {
+    "test": 72,
+    "unknown": 96
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "cpu": "Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "onnxruntime": "1.26.0",
+  "intra_op_threads": 1,
+  "inter_op_threads": 1,
+  "profiles": {
+    "orbit": {
+      "fp32": {
+        "sample_rows": 96,
+        "model_batch": 1,
+        "model_bytes": 22466,
+        "session_load_ms": 5.662335,
+        "onnx_call": {
+          "iterations": 600,
+          "p50_ms": 0.041802,
+          "p95_ms": 0.07661445,
+          "max_ms": 0.471929
+        },
+        "input_to_serialized_json": {
+          "iterations": 100,
+          "p50_ms": 61.4758595,
+          "p95_ms": 82.8319233,
+          "max_ms": 93.145713
+        },
+        "peak_process_rss_mib": 77.203125
+      },
+      "int8": {
+        "sample_rows": 96,
+        "model_batch": 1,
+        "model_bytes": 14693,
+        "session_load_ms": 14.460173,
+        "onnx_call": {
+          "iterations": 600,
+          "p50_ms": 0.0990675,
+          "p95_ms": 0.13469999999999996,
+          "max_ms": 0.818957
+        },
+        "input_to_serialized_json": {
+          "iterations": 100,
+          "p50_ms": 66.5972615,
+          "p95_ms": 93.9792909,
+          "max_ms": 129.542047
+        },
+        "peak_process_rss_mib": 77.703125
+      }
+    },
+    "telemetry": {
+      "fp32": {
+        "sample_rows": 512,
+        "model_batch": 256,
+        "model_bytes": 8675,
+        "session_load_ms": 8.790314,
+        "onnx_call": {
+          "iterations": 600,
+          "p50_ms": 1.093296,
+          "p95_ms": 1.3897324999999998,
+          "max_ms": 1.928187
+        },
+        "input_to_serialized_json": {
+          "iterations": 100,
+          "p50_ms": 8.6832015,
+          "p95_ms": 10.131735249999998,
+          "max_ms": 33.52102
+        },
+        "peak_process_rss_mib": 78.140625
+      },
+      "int8": {
+        "sample_rows": 512,
+        "model_batch": 256,
+        "model_bytes": 10938,
+        "session_load_ms": 12.492025,
+        "onnx_call": {
+          "iterations": 600,
+          "p50_ms": 0.9910435,
+          "p95_ms": 1.7284004499999992,
+          "max_ms": 4.83323
+        },
+        "input_to_serialized_json": {
+          "iterations": 100,
+          "p50_ms": 7.035131,
+          "p95_ms": 11.693945549999999,
+          "max_ms": 34.778152
+        },
+        "peak_process_rss_mib": 79.66796875
+      }
+    }
+  }
+}

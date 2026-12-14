@@ -1,0 +1,3108 @@
+{
+  "schema_version": 1,
+  "kind": "telemetry_replay",
+  "source_id": "NASA-JPL/SMAP/E-13/test/5200:5712",
+  "input_sha256": "90313f2c52f08403384f46b6c47a36d3fa79bb57d3a036a4cdcdb87538fca79b",
+  "bundle_id": "digantara-cpu-replay-v1",
+  "model_sha256": "9ae2528285ca73b99eb36b7bec1742db6e02baeb926b33ae50a22524cdf36586",
+  "manifest_sha256": "f9155191903ebbd72aa5c5b31c4606833204ebf2d2b44ee34438e5ff539e7c9d",
+  "precision": "fp32",
+  "status": "scored",
+  "reasons": [],
+  "quality": {
+    "samples": 512,
+    "observed": 512,
+    "scored": 508
+  },
+  "channel": "E-13",
+  "threshold": 15.369335174560547,
+  "scores_are_probabilities": false,
+  "alert_intervals_half_open": [
+    [
+      42,
+      43
+    ],
+    [
+      198,
+      199
+    ],
+    [
+      238,
+      239
+    ]
+  ],
+  "samples": [
+    {
+      "index": 0,
+      "score": null,
+      "quality": "insufficient_history",
+      "alert": false
+    },
+    {
+      "index": 1,
+      "score": null,
+      "quality": "insufficient_history",
+      "alert": false
+    },
+    {
+      "index": 2,
+      "score": null,
+      "quality": "insufficient_history",
+      "alert": false
+    },
+    {
+      "index": 3,
+      "score": null,
+      "quality": "insufficient_history",
+      "alert": false
+    },
+    {
+      "index": 4,
+      "score": 11.322068214416504,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 5,
+      "score": 2.852224111557007,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 6,
+      "score": 2.867340326309204,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 7,
+      "score": 2.874999761581421,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 8,
+      "score": 2.8905153274536133,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 9,
+      "score": 2.774099588394165,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 10,
+      "score": 2.784240484237671,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 11,
+      "score": 2.774099588394165,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 12,
+      "score": 11.16037368774414,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 13,
+      "score": 1.837306022644043,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 14,
+      "score": 0.2498197853565216,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 15,
+      "score": 0.09413329511880875,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 16,
+      "score": 0.06225711107254028,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 17,
+      "score": 0.5908248424530029,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 18,
+      "score": 0.09981396794319153,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 19,
+      "score": 0.8188254833221436,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 20,
+      "score": 0.035450246185064316,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 21,
+      "score": 0.515998363494873,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 22,
+      "score": 0.035450246185064316,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 23,
+      "score": 0.13290469348430634,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 24,
+      "score": 0.37083756923675537,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 25,
+      "score": 0.1115509569644928,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 26,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 27,
+      "score": 0.10890185832977295,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 28,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 29,
+      "score": 0.21570080518722534,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 30,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 31,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 32,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 33,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 34,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 35,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 36,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 37,
+      "score": 0.2230985164642334,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 38,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 39,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 40,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 41,
+      "score": 17.374591827392578,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 42,
+      "score": 17.02384376525879,
+      "quality": "scored",
+      "alert": true
+    },
+    {
+      "index": 43,
+      "score": 3.5582005977630615,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 44,
+      "score": 3.597827196121216,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 45,
+      "score": 3.662001848220825,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 46,
+      "score": 3.6910836696624756,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 47,
+      "score": 3.8749115467071533,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 48,
+      "score": 3.899620771408081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 49,
+      "score": 3.695190906524658,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 50,
+      "score": 3.580312728881836,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 51,
+      "score": 3.5626423358917236,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 52,
+      "score": 3.4951140880584717,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 53,
+      "score": 3.4026246070861816,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 54,
+      "score": 14.119430541992188,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 55,
+      "score": 1.8721332550048828,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 56,
+      "score": 0.09135076403617859,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 57,
+      "score": 0.38123205304145813,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 58,
+      "score": 0.3158276677131653,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 59,
+      "score": 0.693372905254364,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 60,
+      "score": 0.3878108263015747,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 61,
+      "score": 0.35404136776924133,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 62,
+      "score": 0.1558799296617508,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 63,
+      "score": 0.2718672752380371,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 64,
+      "score": 0.1781259924173355,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 65,
+      "score": 0.203953817486763,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 66,
+      "score": 0.22158563137054443,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 67,
+      "score": 0.09413329511880875,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 68,
+      "score": 0.8242288827896118,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 69,
+      "score": 0.21824632585048676,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 70,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 71,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 72,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 73,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 74,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 75,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 76,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 77,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 78,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 79,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 80,
+      "score": 0.30784574151039124,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 81,
+      "score": 0.30784574151039124,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 82,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 83,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 84,
+      "score": 0.2707325220108032,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 85,
+      "score": 0.3169175386428833,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 86,
+      "score": 0.41535723209381104,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 87,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 88,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 89,
+      "score": 1.4517316818237305,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 90,
+      "score": 13.598316192626953,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 91,
+      "score": 13.120834350585938,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 92,
+      "score": 3.294389009475708,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 93,
+      "score": 3.463010549545288,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 94,
+      "score": 3.6237900257110596,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 95,
+      "score": 3.6535885334014893,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 96,
+      "score": 3.615177869796753,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 97,
+      "score": 3.5313637256622314,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 98,
+      "score": 3.4026246070861816,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 99,
+      "score": 3.336850881576538,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 100,
+      "score": 3.2284412384033203,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 101,
+      "score": 3.2050068378448486,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 102,
+      "score": 14.042861938476562,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 103,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 104,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 105,
+      "score": 0.3665201663970947,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 106,
+      "score": 0.4747048616409302,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 107,
+      "score": 0.7467539310455322,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 108,
+      "score": 0.5725048184394836,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 109,
+      "score": 0.5098834037780762,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 110,
+      "score": 0.3076053261756897,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 111,
+      "score": 0.34366047382354736,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 112,
+      "score": 0.46215325593948364,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 113,
+      "score": 0.41416192054748535,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 114,
+      "score": 0.71129310131073,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 115,
+      "score": 0.1618923842906952,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 116,
+      "score": 0.035450246185064316,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 117,
+      "score": 0.14867772161960602,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 118,
+      "score": 0.03600253164768219,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 119,
+      "score": 0.035450246185064316,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 120,
+      "score": 0.2095436006784439,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 121,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 122,
+      "score": 0.07237643003463745,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 123,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 124,
+      "score": 0.21328112483024597,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 125,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 126,
+      "score": 0.10042086243629456,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 127,
+      "score": 0.19750601053237915,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 128,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 129,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 130,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 131,
+      "score": 0.22196480631828308,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 132,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 133,
+      "score": 0.21433481574058533,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 134,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 135,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 136,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 137,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 138,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 139,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 140,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 141,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 142,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 143,
+      "score": 0.1131126880645752,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 144,
+      "score": 0.31082865595817566,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 145,
+      "score": 0.20847856998443604,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 146,
+      "score": 0.04546940326690674,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 147,
+      "score": 0.17166943848133087,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 148,
+      "score": 0.030036339536309242,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 149,
+      "score": 0.030036339536309242,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 150,
+      "score": 0.16772186756134033,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 151,
+      "score": 0.04871132969856262,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 152,
+      "score": 0.1956470012664795,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 153,
+      "score": 0.22999264299869537,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 154,
+      "score": 0.4270843267440796,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 155,
+      "score": 0.31458526849746704,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 156,
+      "score": 0.5013738870620728,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 157,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 158,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 159,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 160,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 161,
+      "score": 0.17068146169185638,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 162,
+      "score": 0.17068146169185638,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 163,
+      "score": 0.17068146169185638,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 164,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 165,
+      "score": 0.16189104318618774,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 166,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 167,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 168,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 169,
+      "score": 0.20819079875946045,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 170,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 171,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 172,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 173,
+      "score": 0.13054490089416504,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 174,
+      "score": 0.3204367756843567,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 175,
+      "score": 0.36909812688827515,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 176,
+      "score": 0.24114859104156494,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 177,
+      "score": 0.3717038035392761,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 178,
+      "score": 0.6993173360824585,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 179,
+      "score": 0.433896541595459,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 180,
+      "score": 12.051931381225586,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 181,
+      "score": 0.9801637530326843,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 182,
+      "score": 0.196516752243042,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 183,
+      "score": 0.6426433324813843,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 184,
+      "score": 0.21200278401374817,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 185,
+      "score": 0.4174977242946625,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 186,
+      "score": 0.1994611918926239,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 187,
+      "score": 0.6760200262069702,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 188,
+      "score": 0.5357161164283752,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 189,
+      "score": 0.17068146169185638,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 190,
+      "score": 0.7670429348945618,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 191,
+      "score": 0.24333810806274414,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 192,
+      "score": 0.24826788902282715,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 193,
+      "score": 0.23588049411773682,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 194,
+      "score": 0.052959829568862915,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 195,
+      "score": 0.2500351071357727,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 196,
+      "score": 0.21073350310325623,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 197,
+      "score": 17.379304885864258,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 198,
+      "score": 16.721107482910156,
+      "quality": "scored",
+      "alert": true
+    },
+    {
+      "index": 199,
+      "score": 3.6408841609954834,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 200,
+      "score": 3.7155511379241943,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 201,
+      "score": 3.8314270973205566,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 202,
+      "score": 3.8890857696533203,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 203,
+      "score": 3.9031150341033936,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 204,
+      "score": 3.846090078353882,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 205,
+      "score": 3.7670791149139404,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 206,
+      "score": 3.6703686714172363,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 207,
+      "score": 3.597827196121216,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 208,
+      "score": 3.5178298950195312,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 209,
+      "score": 15.828573226928711,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 210,
+      "score": 1.5699045658111572,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 211,
+      "score": 0.3581244945526123,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 212,
+      "score": 0.18281763792037964,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 213,
+      "score": 0.4431086480617523,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 214,
+      "score": 0.672330379486084,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 215,
+      "score": 0.6152117252349854,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 216,
+      "score": 0.4251384437084198,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 217,
+      "score": 0.2719339430332184,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 218,
+      "score": 0.5192010402679443,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 219,
+      "score": 0.23567014932632446,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 220,
+      "score": 0.2478715479373932,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 221,
+      "score": 0.3175545930862427,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 222,
+      "score": 0.2181853950023651,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 223,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 224,
+      "score": 0.13317090272903442,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 225,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 226,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 227,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 228,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 229,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 230,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 231,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 232,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 233,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 234,
+      "score": 0.10234874486923218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 235,
+      "score": 0.2203468680381775,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 236,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 237,
+      "score": 17.590286254882812,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 238,
+      "score": 17.30531883239746,
+      "quality": "scored",
+      "alert": true
+    },
+    {
+      "index": 239,
+      "score": 3.593463659286499,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 240,
+      "score": 3.682832717895508,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 241,
+      "score": 3.80533766746521,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 242,
+      "score": 3.8569748401641846,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 243,
+      "score": 3.8569748401641846,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 244,
+      "score": 3.8314270973205566,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 245,
+      "score": 3.7155511379241943,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 246,
+      "score": 3.615177869796753,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 247,
+      "score": 3.5313637256622314,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 248,
+      "score": 3.4676167964935303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 249,
+      "score": 14.587457656860352,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 250,
+      "score": 1.2758543491363525,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 251,
+      "score": 0.3289061188697815,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 252,
+      "score": 0.1223490983247757,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 253,
+      "score": 0.4716755747795105,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 254,
+      "score": 0.5590623617172241,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 255,
+      "score": 0.6569600105285645,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 256,
+      "score": 0.20706430077552795,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 257,
+      "score": 0.32851168513298035,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 258,
+      "score": 0.4788171947002411,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 259,
+      "score": 0.23128007352352142,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 260,
+      "score": 0.23982331156730652,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 261,
+      "score": 0.4551325738430023,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 262,
+      "score": 0.11033405363559723,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 263,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 264,
+      "score": 0.12155857682228088,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 265,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 266,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 267,
+      "score": 0.2136402726173401,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 268,
+      "score": 0.08568277955055237,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 269,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 270,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 271,
+      "score": 0.20469310879707336,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 272,
+      "score": 0.08844819664955139,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 273,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 274,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 275,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 276,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 277,
+      "score": 0.1226205825805664,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 278,
+      "score": 0.16711778938770294,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 279,
+      "score": 0.3943793773651123,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 280,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 281,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 282,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 283,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 284,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 285,
+      "score": 0.23998862504959106,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 286,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 287,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 288,
+      "score": 0.12476509809494019,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 289,
+      "score": 0.1506006419658661,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 290,
+      "score": 0.34136253595352173,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 291,
+      "score": 0.22879713773727417,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 292,
+      "score": 0.22412216663360596,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 293,
+      "score": 0.06225711107254028,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 294,
+      "score": 1.9600893259048462,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 295,
+      "score": 14.989501953125,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 296,
+      "score": 14.21779727935791,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 297,
+      "score": 3.355694532394409,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 298,
+      "score": 3.47680926322937,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 299,
+      "score": 3.5133023262023926,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 300,
+      "score": 3.504223346710205,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 301,
+      "score": 3.4905483722686768,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 302,
+      "score": 3.3885796070098877,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 303,
+      "score": 3.3038277626037598,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 304,
+      "score": 3.1677348613739014,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 305,
+      "score": 15.296249389648438,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 306,
+      "score": 0.4389600455760956,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 307,
+      "score": 0.22581049799919128,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 308,
+      "score": 0.10462930798530579,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 309,
+      "score": 0.36331674456596375,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 310,
+      "score": 0.3472791612148285,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 311,
+      "score": 0.5112744569778442,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 312,
+      "score": 0.3132157325744629,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 313,
+      "score": 0.43201032280921936,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 314,
+      "score": 0.28999361395835876,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 315,
+      "score": 0.34638074040412903,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 316,
+      "score": 0.06226906180381775,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 317,
+      "score": 0.3798496723175049,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 318,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 319,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 320,
+      "score": 0.035450246185064316,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 321,
+      "score": 0.035450246185064316,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 322,
+      "score": 0.035450246185064316,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 323,
+      "score": 0.035450246185064316,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 324,
+      "score": 0.13592231273651123,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 325,
+      "score": 0.33102384209632874,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 326,
+      "score": 0.3911570906639099,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 327,
+      "score": 0.25369495153427124,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 328,
+      "score": 0.15686264634132385,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 329,
+      "score": 0.14158493280410767,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 330,
+      "score": 0.18615245819091797,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 331,
+      "score": 0.5158652663230896,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 332,
+      "score": 0.4317901134490967,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 333,
+      "score": 0.4485563039779663,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 334,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 335,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 336,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 337,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 338,
+      "score": 0.2545163035392761,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 339,
+      "score": 0.15675854682922363,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 340,
+      "score": 0.3488517999649048,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 341,
+      "score": 0.07084042578935623,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 342,
+      "score": 0.030036339536309242,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 343,
+      "score": 0.030036339536309242,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 344,
+      "score": 0.1603570282459259,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 345,
+      "score": 0.1278400868177414,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 346,
+      "score": 0.14082807302474976,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 347,
+      "score": 0.03783673420548439,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 348,
+      "score": 0.1940343827009201,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 349,
+      "score": 0.23735061287879944,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 350,
+      "score": 0.2609490156173706,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 351,
+      "score": 0.6206831932067871,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 352,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 353,
+      "score": 0.3282230496406555,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 354,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 355,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 356,
+      "score": 0.2570176124572754,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 357,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 358,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 359,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 360,
+      "score": 0.17068146169185638,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 361,
+      "score": 0.17068146169185638,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 362,
+      "score": 0.1561671495437622,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 363,
+      "score": 0.1699206829071045,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 364,
+      "score": 0.6766388416290283,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 365,
+      "score": 0.02150888927280903,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 366,
+      "score": 0.347606897354126,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 367,
+      "score": 0.07401782274246216,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 368,
+      "score": 0.14242295920848846,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 369,
+      "score": 0.2005023956298828,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 370,
+      "score": 0.39298418164253235,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 371,
+      "score": 0.6320465803146362,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 372,
+      "score": 0.3608240485191345,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 373,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 374,
+      "score": 0.31257057189941406,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 375,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 376,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 377,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 378,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 379,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 380,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 381,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 382,
+      "score": 0.17068146169185638,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 383,
+      "score": 0.18003135919570923,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 384,
+      "score": 0.19195473194122314,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 385,
+      "score": 0.5292230248451233,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 386,
+      "score": 0.2269325852394104,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 387,
+      "score": 0.3120596706867218,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 388,
+      "score": 0.041206665337085724,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 389,
+      "score": 0.16837769746780396,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 390,
+      "score": 0.1344747245311737,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 391,
+      "score": 0.04382758587598801,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 392,
+      "score": 0.11932072043418884,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 393,
+      "score": 0.32860589027404785,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 394,
+      "score": 0.26100075244903564,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 395,
+      "score": 0.06096084415912628,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 396,
+      "score": 0.20819807052612305,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 397,
+      "score": 0.09806570410728455,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 398,
+      "score": 0.030036339536309242,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 399,
+      "score": 0.030036339536309242,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 400,
+      "score": 0.16856148838996887,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 401,
+      "score": 0.052209265530109406,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 402,
+      "score": 0.2017405480146408,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 403,
+      "score": 0.22856920957565308,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 404,
+      "score": 0.08484023809432983,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 405,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 406,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 407,
+      "score": 0.3866966962814331,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 408,
+      "score": 0.1363343894481659,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 409,
+      "score": 0.2781599760055542,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 410,
+      "score": 0.17068146169185638,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 411,
+      "score": 0.2757539749145508,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 412,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 413,
+      "score": 0.4590740203857422,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 414,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 415,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 416,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 417,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 418,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 419,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 420,
+      "score": 0.2053927630186081,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 421,
+      "score": 0.3192980885505676,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 422,
+      "score": 0.17068146169185638,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 423,
+      "score": 0.3186590075492859,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 424,
+      "score": 6.2114787101745605,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 425,
+      "score": 13.123485565185547,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 426,
+      "score": 3.8294334411621094,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 427,
+      "score": 10.926118850708008,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 428,
+      "score": 0.6602658629417419,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 429,
+      "score": 0.3002997636795044,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 430,
+      "score": 0.6280699968338013,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 431,
+      "score": 0.5839923620223999,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 432,
+      "score": 0.7606225609779358,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 433,
+      "score": 0.6967068910598755,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 434,
+      "score": 0.31174084544181824,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 435,
+      "score": 0.4805561900138855,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 436,
+      "score": 0.24047116935253143,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 437,
+      "score": 0.46495431661605835,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 438,
+      "score": 0.29056859016418457,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 439,
+      "score": 0.259971022605896,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 440,
+      "score": 2.020477294921875,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 441,
+      "score": 0.6897556185722351,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 442,
+      "score": 11.357670783996582,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 443,
+      "score": 10.426987648010254,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 444,
+      "score": 2.5750958919525146,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 445,
+      "score": 2.6117923259735107,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 446,
+      "score": 2.6214587688446045,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 447,
+      "score": 2.568510055541992,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 448,
+      "score": 2.4902782440185547,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 449,
+      "score": 2.430305004119873,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 450,
+      "score": 2.411886692047119,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 451,
+      "score": 7.063017845153809,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 452,
+      "score": 4.225980758666992,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 453,
+      "score": 0.5072498917579651,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 454,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 455,
+      "score": 0.06872162967920303,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 456,
+      "score": 0.25224655866622925,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 457,
+      "score": 0.06225711107254028,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 458,
+      "score": 0.125667542219162,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 459,
+      "score": 0.2978634834289551,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 460,
+      "score": 0.2958543300628662,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 461,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 462,
+      "score": 0.2290797233581543,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 463,
+      "score": 0.21824632585048676,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 464,
+      "score": 0.21824632585048676,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 465,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 466,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 467,
+      "score": 0.2373255491256714,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 468,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 469,
+      "score": 0.24025630950927734,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 470,
+      "score": 0.3055555820465088,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 471,
+      "score": 0.6474593877792358,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 472,
+      "score": 1.315625786781311,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 473,
+      "score": 14.612138748168945,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 474,
+      "score": 14.346919059753418,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 475,
+      "score": 3.2660863399505615,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 476,
+      "score": 3.3132665157318115,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 477,
+      "score": 3.369804859161377,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 478,
+      "score": 3.6194894313812256,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 479,
+      "score": 3.5626423358917236,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 480,
+      "score": 3.421294927597046,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 481,
+      "score": 3.3132665157318115,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 482,
+      "score": 3.280233860015869,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 483,
+      "score": 3.1446173191070557,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 484,
+      "score": 12.53732967376709,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 485,
+      "score": 0.7442454099655151,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 486,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 487,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 488,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 489,
+      "score": 0.2746666669845581,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 490,
+      "score": 0.29304659366607666,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 491,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 492,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 493,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 494,
+      "score": 0.23758745193481445,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 495,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 496,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 497,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 498,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 499,
+      "score": 0.21824632585048676,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 500,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 501,
+      "score": 0.2484401911497116,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 502,
+      "score": 0.2783058285713196,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 503,
+      "score": 0.30784574151039124,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 504,
+      "score": 0.3370625674724579,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 505,
+      "score": 0.39453786611557007,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 506,
+      "score": 0.39453786611557007,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 507,
+      "score": 0.4228014647960663,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 508,
+      "score": 0.47839370369911194,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 509,
+      "score": 0.47839370369911194,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 510,
+      "score": 0.4228014647960663,
+      "quality": "scored",
+      "alert": false
+    },
+    {
+      "index": 511,
+      "score": 0.36595913767814636,
+      "quality": "scored",
+      "alert": false
+    }
+  ]
+}

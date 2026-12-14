@@ -1,0 +1,329 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CPU Replay v1 Report",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "source_id",
+        "input_sha256",
+        "bundle_id",
+        "model_sha256",
+        "precision",
+        "status",
+        "reasons",
+        "kind",
+        "quality",
+        "windows",
+        "manifest_sha256"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "integer",
+          "const": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "input_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bundle_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "model_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "precision": {
+          "enum": [
+            "fp32",
+            "int8"
+          ]
+        },
+        "status": {
+          "enum": [
+            "scored",
+            "withheld"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "kind": {
+          "const": "orbit_observations"
+        },
+        "quality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "samples",
+            "observed",
+            "estimated",
+            "rejected",
+            "innovation_alert_rows",
+            "accepted_windows"
+          ],
+          "properties": {
+            "samples": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "observed": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "estimated": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rejected": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "innovation_alert_rows": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "accepted_windows": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "windows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "start_s",
+              "end_s",
+              "label",
+              "candidate",
+              "known_class_confidence",
+              "estimated_semimajor_km",
+              "support_distance",
+              "reasons",
+              "accepted_updates"
+            ],
+            "properties": {
+              "start_s": {
+                "type": "number"
+              },
+              "end_s": {
+                "type": "number"
+              },
+              "label": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "candidate": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "known_class_confidence": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "estimated_semimajor_km": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "support_distance": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "reasons": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "accepted_updates": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "manifest_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "source_id",
+        "input_sha256",
+        "bundle_id",
+        "model_sha256",
+        "precision",
+        "status",
+        "reasons",
+        "kind",
+        "channel",
+        "threshold",
+        "scores_are_probabilities",
+        "quality",
+        "alert_intervals_half_open",
+        "samples",
+        "manifest_sha256"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "integer",
+          "const": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "input_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bundle_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "model_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "precision": {
+          "enum": [
+            "fp32",
+            "int8"
+          ]
+        },
+        "status": {
+          "enum": [
+            "scored",
+            "withheld"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "kind": {
+          "const": "telemetry_replay"
+        },
+        "channel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "threshold": {
+          "type": "number"
+        },
+        "scores_are_probabilities": {
+          "const": false
+        },
+        "quality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "samples",
+            "observed",
+            "scored"
+          ],
+          "properties": {
+            "samples": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "observed": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "scored": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "alert_intervals_half_open": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "samples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "index",
+              "score",
+              "quality",
+              "alert"
+            ],
+            "properties": {
+              "index": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "score": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "quality": {
+                "enum": [
+                  "missing_input",
+                  "scored",
+                  "insufficient_history"
+                ]
+              },
+              "alert": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "manifest_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    }
+  ]
+}
